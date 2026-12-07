@@ -21,7 +21,7 @@
         <div style:display="flex" style:flex-wrap="wrap" style:gap="0.5rem" style:margin-top="1rem">
             <a href="https://github.com/Manchick0">GitHub</a>
             <a href="https://modrinth.com/user/Manchick">Modrinth</a>
-            <a href="mailto:manchiking@gmail.com">Contact</a>
+            <a href="mailto:ivan@rudomotkin.com">Contact</a>
         </div>
     </div>
 </div>
